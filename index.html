@@ -3,117 +3,87 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bartuureps – Premium Rep Discoveries</title>
+<title>Bartuu Reps</title>
 <style>
 body {
-    margin:0;
-    font-family: Arial, sans-serif;
-    background:#0f0f0f;
-    color:white;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0f0f0f;
+    color: #fff;
 }
+a { text-decoration: none; color: #ff3c3c; }
 header {
-    text-align:center;
-    padding:100px 20px;
+    padding: 50px;
+    text-align: center;
 }
-h1 {
-    font-size:48px;
-}
+header h1 { font-size: 3em; margin-bottom: 10px; }
+header p { font-size: 1.2em; margin-bottom: 20px; }
 button {
-    padding:15px 30px;
-    margin:10px;
-    background:#ff3c00;
-    border:none;
-    color:white;
-    font-size:16px;
-    cursor:pointer;
+    background: #ff3c3c;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 5px;
 }
-section {
-    padding:60px 20px;
-    max-width:1100px;
-    margin:auto;
-}
-.grid {
-    display:grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap:20px;
-}
-.card {
-    background:#1a1a1a;
-    padding:20px;
-    border-radius:10px;
-}
-table {
-    width:100%;
-    border-collapse: collapse;
-}
-th, td {
-    padding:12px;
-    border-bottom:1px solid #333;
-}
-footer {
-    text-align:center;
-    padding:40px;
-    background:#111;
-    font-size:14px;
-}
+section { padding: 50px 20px; text-align: center; }
+.grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+.card { background: #1a1a1a; padding: 20px; width: 200px; border-radius: 8px; }
+.card img { width: 100%; border-radius: 5px; }
+footer { padding: 20px; background: #0f0f0f; text-align: center; font-size: 0.9em; margin-top: 50px; }
+input, textarea { width: 80%; padding: 10px; margin: 10px 0; border-radius: 5px; border: none; }
+form { display: flex; flex-direction: column; align-items: center; }
 </style>
 </head>
 <body>
 
 <header>
-<h1>Bartuureps</h1>
-<p>Premium Rep Discoveries & QC</p>
-<button>Sprawdź Finds</button>
-<button>Narzędzia</button>
+<h1>Bartuu Reps</h1>
+<p>Najlepsze repliki w jednym miejscu</p>
+<button onclick="location.href='#qc'">QC Finder</button>
+<button onclick="location.href='#produkty'">Lista produktów</button>
 </header>
 
-<section>
-<h2>Narzędzia</h2>
+<section id="produkty">
+<h2>Kategorie</h2>
 <div class="grid">
-<div class="card">Tutorial – Jak zamawiać</div>
-<div class="card">Tracking Paczki</div>
-<div class="card">Link Converter</div>
-<div class="card">Quality Check</div>
+<div class="card"><img src="https://via.placeholder.com/200x150" alt="Buty"><p>Buty 👟</p></div>
+<div class="card"><img src="https://via.placeholder.com/200x150" alt="Bluzy"><p>Bluzy 👕</p></div>
+<div class="card"><img src="https://via.placeholder.com/200x150" alt="Kurtki"><p>Kurtki 🧥</p></div>
+<div class="card"><img src="https://via.placeholder.com/200x150" alt="Akcesoria"><p>Akcesoria 🎒</p></div>
 </div>
 </section>
 
-<section>
-<h2>Latest Finds</h2>
+<section id="qc">
+<h2>QC Finder</h2>
+<p>Wklej link do produktu, dodaj zdjęcie QC i krótki opis. Wyślemy Ci odpowiedź na email.</p>
+<form>
+<input type="text" placeholder="Nazwa produktu" required>
+<input type="url" placeholder="Link do produktu" required>
+<input type="url" placeholder="Link / zdjęcie QC" required>
+<textarea placeholder="Krótki opis" required></textarea>
+<button type="submit">Wyślij</button>
+</form>
+</section>
+
+<section id="poradniki">
+<h2>Poradniki</h2>
 <div class="grid">
-<div class="card">Nike Air Max 97 – 🔥🔥🔥</div>
-<div class="card">Supreme Hoodie – 🔥🔥</div>
-<div class="card">Off White Tee – 🔥🔥🔥</div>
+<div class="card"><img src="https://via.placeholder.com/200x150" alt="Poradnik1"><p>Jak kupować repliki z Chin</p></div>
+<div class="card"><img src="https://via.placeholder.com/200x150" alt="Poradnik2"><p>Jak sprawdzać QC przed wysyłką</p></div>
+<div class="card"><img src="https://via.placeholder.com/200x150" alt="Poradnik3"><p>Najlepsi sprzedawcy</p></div>
 </div>
 </section>
 
-<section>
-<h2>Spreadsheet</h2>
-<table>
-<tr>
-<th>Nazwa</th>
-<th>Cena</th>
-<th>QC</th>
-</tr>
-<tr>
-<td>Air Max 97</td>
-<td>450 zł</td>
-<td>🔥🔥🔥</td>
-</tr>
-<tr>
-<td>Supreme Hoodie</td>
-<td>300 zł</td>
-<td>🔥🔥</td>
-</tr>
-</table>
-</section>
-
-<section>
-<h2>Disclaimer</h2>
-<p>Nie jesteśmy powiązani z żadnymi marketplace ani markami. Strona ma charakter informacyjny.</p>
+<section id="discord">
+<h2>Dołącz do naszej społeczności</h2>
+<p>Dołącz do naszego Discorda i bądź na bieżąco z najnowszymi repami!</p>
+<button onclick="window.open('https://discord.gg/twoj-link','_blank')">Discord</button>
 </section>
 
 <footer>
-© 2026 Bartuureps – Wszelkie prawa zastrzeżone
+© 2026 Bartuu Reps | Kontakt: kontakt@bartuureps.pl | Regulamin
 </footer>
 
 </body>
